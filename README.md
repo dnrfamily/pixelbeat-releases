@@ -16,11 +16,13 @@ If the product is shown as unavailable in the bot, join the announcement channel
 
 ## PixelBeat Semi-Automatic
 
-The semi-automatic edition is available through the official PR.SOCIAL Market:
+PixelBeat Semi-Automatic is the official PR.SOCIAL Market edition:
 
-https://pr.social/market-soft?id=7
+**Buy PixelBeat Semi-Automatic on PR.SOCIAL Market:** https://pr.social/market-soft?id=7
 
-In the semi-automatic edition, PixelBeat manages the queue and timing, and you click Like or Follow yourself.
+PixelBeat receives tasks through the official PR.SOCIAL Worker API, opens the correct Instagram profile, and manages the task queue, separate Chrome profiles, account rotation, timing, and reporting. You remain in control and click Like or Follow yourself for each task.
+
+This edition is designed for buyers who prefer manual execution with an organized multi-profile queue instead of clicking through tasks one account at a time without a system.
 
 ## Requirements
 
