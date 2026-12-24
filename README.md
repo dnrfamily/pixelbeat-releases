@@ -6,7 +6,7 @@ PixelBeat helps you manage PR.SOCIAL Worker API tasks with separate profiles for
 
 PixelBeat Full Automatic works through the official PR.SOCIAL Worker API. It manages the task queue, account rotation, timing, and reporting from your own device.
 
-The Full Automatic licence includes the Windows program and the Android APK. The same licence token is used for the APK and is bound to 1 device.
+The Windows program and the Android APK are separate products. Each licence token works only on its own platform — a Windows licence in the Windows program, an Android licence in the APK — and is bound to 1 device.
 
 ### Android APK free trial
 
